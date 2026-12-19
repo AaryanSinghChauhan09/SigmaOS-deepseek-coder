@@ -1,6 +1,6 @@
 ---
 name: sigmaos-deepseek-coder-maintenance
-description: Maintain SigmaOS-deepseek-coder (system): DeepSeek Coder AI integration for SigmaOS
+description: "Maintain SigmaOS-deepseek-coder (system): DeepSeek Coder AI integration for SigmaOS"
 ---
 
 # SigmaOS-deepseek-coder Maintenance & Parity Skill
