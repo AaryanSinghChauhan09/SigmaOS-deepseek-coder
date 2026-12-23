@@ -3,6 +3,7 @@ name = "sigmaos_deepseek_coder"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder"
 description = "DeepSeek Coder AI integration for SigmaOS"
 
 [[bin]]
