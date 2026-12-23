@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-deepseek-coder"
 version = "0.1.0"
-category = "tools"
+category = "AI Framework"
 description = "DeepSeek Coder AI integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
